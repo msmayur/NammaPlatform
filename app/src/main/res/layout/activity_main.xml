@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/primary_blue">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/bg_dark"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/about_app_name"
+            android:textColor="@color/primary_yellow"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_full_name"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:gravity="center"/>
+    </LinearLayout>
+
+    <!-- Top action buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <Button
+            android:id="@+id/btnChat"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="@string/ai_help_button"
+            android:textColor="@color/primary_blue"
+            android:textSize="13sp"
+            android:backgroundTint="@color/primary_yellow"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btnHelp"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="@string/help_button"
+            android:textColor="@color/white"
+            android:textSize="13sp"
+            android:backgroundTint="@color/bg_card"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/llFavouritesSection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/favourites_title"
+            android:textColor="@color/primary_yellow"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:paddingBottom="6dp"/>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:id="@+id/llFavouritesChips"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"/>
+        </HorizontalScrollView>
+    </LinearLayout>
+
+    <!-- Station Selector -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/select_station_label"
+            android:textColor="@color/primary_yellow"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:paddingBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/etSearch"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="@string/search_hint_dots"
+            android:textColorHint="@color/text_secondary"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:background="@color/bg_card"
+            android:padding="12dp"
+            android:inputType="text"
+            android:importantForAutofill="no" />
+
+        <ListView
+            android:id="@+id/lvStations"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/bg_card"
+            android:visibility="gone"
+            android:maxHeight="200dp"
+            android:divider="@color/bg_surface"
+            android:dividerHeight="1dp"/>
+
+        <!-- Selected station row with favourite button -->
+        <LinearLayout
+            android:id="@+id/llSelectedStation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@color/bg_card"
+            android:padding="10dp"
+            android:layout_marginTop="6dp"
+            android:gravity="center_vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvSelectedStationKannada"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/primary_yellow"
+                    android:textSize="18sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/tvSelectedStationEnglish"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/white"
+                    android:textSize="13sp"/>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnFavourite"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:text="@string/star_icon"
+                android:textSize="20sp"
+                android:backgroundTint="@color/bg_surface"
+                android:padding="0dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvNextTrainsLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/next_trains"
+        android:textColor="@color/primary_yellow"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="4dp"
+        android:visibility="gone"/>
+
+    <!-- Train list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvTrains"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"/>
+
+    <!-- Empty state -->
+    <TextView
+        android:id="@+id/tvEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/select_station_prompt"
+        android:textColor="@color/text_secondary"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:padding="32dp"/>
+
+</LinearLayout>

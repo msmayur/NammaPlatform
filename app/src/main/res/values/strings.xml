@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma Platform</string>
+    <string name="app_tagline">ನಮ್ಮ ರೈಲ್ವೆ ಮಾರ್ಗದರ್ಶಿ</string>
+
+    <!-- Station selection -->
+    <string name="select_station">ನಿಲ್ದಾಣ ಆಯ್ಕೆ ಮಾಡಿ\nSelect Station</string>
+    <string name="search_hint">ನಿಲ್ದಾಣ ಹುಡುಕಿ / Search station</string>
+
+    <!-- Train info labels -->
+    <string name="next_trains">ಮುಂದಿನ 3 ರೈಲುಗಳು\nNext 3 Trains</string>
+    <string name="platform">ಪ್ಲಾಟ್‌ಫಾರ್ಮ್\nPlatform</string>
+    <string name="departure">ಹೊರಡುವ ಸಮಯ\nDeparture</string>
+    <string name="coach_layout">ಕೋಚ್ ವ್ಯವಸ್ಥೆ\nCoach Layout</string>
+
+    <!-- Help button -->
+    <string name="help_me">ಸಹಾಯ ಮಾಡಿ\nHelp Me</string>
+
+    <!-- Coach labels -->
+    <string name="coach_engine">ಎಂಜಿನ್</string>
+    <string name="coach_general">ಸಾಮಾನ್ಯ</string>
+    <string name="coach_ladies">ಮಹಿಳಾ</string>
+    <string name="coach_sleeper">ಸ್ಲೀಪರ್</string>
+    <string name="coach_ac">ಎ.ಸಿ.</string>
+
+    <!-- No data -->
+    <string name="no_trains">ಈ ನಿಲ್ದಾಣಕ್ಕೆ ಯಾವುದೇ ರೈಲು ಇಲ್ಲ\nNo trains available for this station</string>
+
+    <!-- Direction -->
+    <string name="direction_label">← ಪ್ರಯಾಣ ದಿಕ್ಕು / Direction of Travel</string>
+
+    <!-- Chat Bot -->
+    <string name="bot_icon">🤖</string>
+    <string name="chat_header_kn">ಸಹಾಯ ಕೇಂದ್ರ</string>
+    <string name="chat_header_en">AI Help Assistant · Powered by Gemini</string>
+    <string name="chat_typing">🤖 ಉತ್ತರಿಸುತ್ತಿದ್ದಾರೆ... / Thinking...</string>
+    <string name="chat_hint">ಪ್ರಶ್ನೆ ಕೇಳಿ / Ask a question...</string>
+    <string name="chat_q1">ಸಾಮಾನ್ಯ ಕೋಚ್ ಎಲ್ಲಿ?</string>
+    <string name="chat_q2">ಟಿಕೆಟ್ ಹೇಗೆ ತೆಗೆಯುವುದು?</string>
+    <string name="chat_q3">ರೈಲು ತಡವಾದರೆ?</string>
+    <string name="chat_q4">Ladies coach rules</string>
+    <string name="back_icon">←</string>
+    <string name="send_icon">➤</string>
+
+    <!-- Help Page -->
+    <string name="help_title">ಸಹಾಯ / Help</string>
+    <string name="emergency_contacts_title">🚨 ತುರ್ತು ಸಂಪರ್ಕ / Emergency Contacts</string>
+    <string name="helpline_139">📞 ರೈಲ್ವೆ ಸಹಾಯವಾಣಿ: 139</string>
+    <string name="helpline_1512">📞 ರೈಲ್ವೆ ಪೊಲೀಸ್: 1512</string>
+    <string name="helpline_182">📞 ಮಹಿಳಾ ಸಹಾಯ: 182</string>
+    <string name="helpline_108">📞 ವೈದ್ಯಕೀಯ ತುರ್ತು: 108</string>
+
+    <string name="how_to_use_title">📖 ಅಪ್ ಹೇಗೆ ಬಳಸುವುದು / How to Use</string>
+    <string name="how_to_step1">1️⃣  ನಿಲ್ದಾಣ ಆಯ್ಕೆ ಮಾಡಿ\n    Select your station from the list</string>
+    <string name="how_to_step2">2️⃣  ಮುಂದಿನ 3 ರೈಲುಗಳನ್ನು ನೋಡಿ\n    View next 3 trains</string>
+    <string name="how_to_step3">3️⃣  ರೈಲು ಕಾರ್ಡ್ ತಟ್ಟಿ ಕೋಚ್ ನೋಡಿ\n    Tap train card to see coach layout</string>
+    <string name="how_to_step4">4️⃣  ಸಹಾಯ ಮಾಡಿ ಒತ್ತಿ ಕನ್ನಡದಲ್ಲಿ ಕೇಳಿ\n    Press Help Me for Kannada audio</string>
+    <string name="how_to_step5">5️⃣  ⭐ ಒತ್ತಿ ನಿಲ್ದಾಣ ಉಳಿಸಿ\n    Tap ⭐ to save favourite station</string>
+
+    <string name="coach_guide_title">🚂 ಕೋಚ್ ಮಾರ್ಗದರ್ಶಿ / Coach Guide</string>
+    <string name="guide_engine">🔵 ಎಂಜಿನ್ — ರೈಲಿನ ಮುಂಭಾಗ\n     Engine — Front of train</string>
+    <string name="guide_general">🟡 ಸಾಮಾನ್ಯ — ಟಿಕೆಟ್ ಇಲ್ಲದೆ ಪ್ರಯಾಣ\n     General — Travel without reservation</string>
+    <string name="guide_ladies">🩷 ಮಹಿಳಾ — ಮಹಿಳೆಯರಿಗೆ ಮಾತ್ರ\n     Ladies — Women only coach</string>
+    <string name="guide_sleeper">⬜ ಸ್ಲೀಪರ್ — ಕಾಯ್ದಿರಿಸಿದ ಬರ್ತ್\n     Sleeper — Reserved berths</string>
+    <string name="guide_ac">🟢 ಎ.ಸಿ. — ಹವಾನಿಯಂತ್ರಿತ\n     AC — Air conditioned coach</string>
+
+    <string name="about_app_name">ನಮ್ಮ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್</string>
+    <string name="app_full_name">Namma Platform · ನಮ್ಮ ರೈಲ್ವೆ ಮಾರ್ಗದರ್ಶಿ</string>
+    <string name="app_version">Version 1.0</string>
+    <string name="made_for_rural">ಗ್ರಾಮೀಣ ಪ್ರಯಾಣಿಕರಿಗಾಗಿ ರಚಿಸಲಾಗಿದೆ\nMade for rural Karnataka passengers</string>
+
+    <!-- Main Activity -->
+    <string name="ai_help_button">🤖 AI ಸಹಾಯ</string>
+    <string name="help_button">❓ ಸಹಾಯ</string>
+    <string name="favourites_title">⭐ ಮೆಚ್ಚಿನ ನಿಲ್ದಾಣಗಳು / Favourites</string>
+    <string name="search_hint_dots">ನಿಲ್ದಾಣ ಹುಡುಕಿ / Search station...</string>
+    <string name="select_station_label">ನಿಲ್ದಾಣ ಆಯ್ಕೆ ಮಾಡಿ / Select Station</string>
+    <string name="star_icon">⭐</string>
+    <string name="select_station_prompt">ಮೇಲೆ ನಿಲ್ದಾಣ ಆಯ್ಕೆ ಮಾಡಿ\nPlease select a station above</string>
+</resources>

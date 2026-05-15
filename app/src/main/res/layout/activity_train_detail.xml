@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/primary_blue">
+
+    <!-- Back + Title -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/bg_dark"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:text="←"
+            android:textColor="@color/primary_yellow"
+            android:textSize="20sp"
+            android:backgroundTint="@color/bg_card"
+            android:padding="0dp"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingStart="12dp">
+
+            <TextView
+                android:id="@+id/tvDetailTrainKannada"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/primary_yellow"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvDetailTrainEnglish"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:textSize="14sp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Platform banner -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/primary_yellow"
+        android:padding="16dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ನಂ."
+            android:textColor="@color/primary_blue"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvDetailPlatform"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/primary_blue"
+            android:textSize="48sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- Coach layout section -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ಕೋಚ್ ವ್ಯವಸ್ಥೆ / Coach Layout"
+        android:textColor="@color/primary_yellow"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:padding="16dp"
+        android:paddingBottom="4dp"/>
+
+    <!-- Direction label -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="← ಪ್ರಯಾಣ ದಿಕ್ಕು / Direction of Travel"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:paddingStart="16dp"
+        android:paddingBottom="8dp"/>
+
+    <!-- Horizontal scrollable coach strip -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:id="@+id/llCoachContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"/>
+    </HorizontalScrollView>
+
+    <!-- Colour legend -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@color/bg_card"
+        android:layout_margin="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ಬಣ್ಣದ ಅರ್ಥ / Colour Legend"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingBottom="4dp">
+            <View android:layout_width="20dp" android:layout_height="20dp" android:background="@color/coach_engine"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="  ಎಂಜಿನ್ / Engine" android:textColor="@color/white" android:textSize="13sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingBottom="4dp">
+            <View android:layout_width="20dp" android:layout_height="20dp" android:background="@color/coach_general"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="  ಸಾಮಾನ್ಯ / General (Unreserved)" android:textColor="@color/white" android:textSize="13sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingBottom="4dp">
+            <View android:layout_width="20dp" android:layout_height="20dp" android:background="@color/coach_ladies"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="  ಮಹಿಳಾ / Ladies" android:textColor="@color/white" android:textSize="13sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingBottom="4dp">
+            <View android:layout_width="20dp" android:layout_height="20dp" android:background="@color/coach_sleeper"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="  ಸ್ಲೀಪರ್ / Sleeper" android:textColor="@color/white" android:textSize="13sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <View android:layout_width="20dp" android:layout_height="20dp" android:background="@color/coach_ac"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="  ಎ.ಸಿ. / AC Coach" android:textColor="@color/white" android:textSize="13sp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Spacer -->
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+
+    <!-- HELP ME button -->
+    <Button
+        android:id="@+id/btnHelpMe"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:layout_margin="16dp"
+        android:text="🔊  ಸಹಾಯ ಮಾಡಿ · Help Me"
+        android:textColor="@color/primary_blue"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/primary_yellow"/>
+
+</LinearLayout>

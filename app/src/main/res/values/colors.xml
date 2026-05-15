@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary palette -->
+    <color name="primary_blue">#0A2472</color>
+    <color name="primary_yellow">#FFD700</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Coach colours -->
+    <color name="coach_engine">#0A2472</color>       <!-- Dark Blue -->
+    <color name="coach_general">#FFD700</color>      <!-- Golden Yellow -->
+    <color name="coach_ladies">#FF69B4</color>       <!-- Rose Pink -->
+    <color name="coach_sleeper">#CCCCCC</color>      <!-- Light Grey -->
+    <color name="coach_ac">#4CAF50</color>           <!-- Green -->
+
+    <!-- Text colours -->
+    <color name="text_on_blue">#FFFFFF</color>
+    <color name="text_on_yellow">#000000</color>
+    <color name="text_secondary">#B0BEC5</color>
+
+    <!-- Background -->
+    <color name="bg_dark">#081A5E</color>
+    <color name="bg_card">#0D2E8A</color>
+    <color name="bg_surface">#112FA0</color>
+</resources>

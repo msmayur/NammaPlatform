@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/primary_blue">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_dark"
+        android:padding="16dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/btnChatBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:text="@string/back_icon"
+            android:textColor="@color/primary_yellow"
+            android:textSize="20sp"
+            android:backgroundTint="@color/bg_card"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/chat_header_kn"
+                android:textColor="@color/primary_yellow"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/chat_header_en"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/bot_icon"
+            android:textSize="32sp"
+            android:importantForAccessibility="no" />
+    </LinearLayout>
+
+    <!-- Chat messages -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvChat"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:clipToPadding="false"/>
+
+    <!-- Typing indicator -->
+    <TextView
+        android:id="@+id/tvTyping"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/chat_typing"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:padding="12dp"
+        android:visibility="gone"/>
+
+    <!-- Quick question chips -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnQ1"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="@string/chat_q1"
+                android:textSize="12sp"
+                android:textColor="@color/primary_blue"
+                android:backgroundTint="@color/primary_yellow"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnQ2"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="@string/chat_q2"
+                android:textSize="12sp"
+                android:textColor="@color/primary_blue"
+                android:backgroundTint="@color/primary_yellow"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnQ3"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="@string/chat_q3"
+                android:textSize="12sp"
+                android:textColor="@color/primary_blue"
+                android:backgroundTint="@color/primary_yellow"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnQ4"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="@string/chat_q4"
+                android:textSize="12sp"
+                android:textColor="@color/primary_blue"
+                android:backgroundTint="@color/primary_yellow"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Input bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/bg_dark"
+        android:padding="8dp">
+
+        <EditText
+            android:id="@+id/etChatInput"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:hint="@string/chat_hint"
+            android:textColorHint="@color/text_secondary"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:background="@color/bg_card"
+            android:padding="12dp"
+            android:inputType="text"
+            android:layout_marginEnd="8dp"
+            android:importantForAutofill="no" />
+
+        <Button
+            android:id="@+id/btnSend"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:text="@string/send_icon"
+            android:textSize="20sp"
+            android:textColor="@color/primary_blue"
+            android:backgroundTint="@color/primary_yellow"
+            android:padding="0dp"/>
+    </LinearLayout>
+</LinearLayout>

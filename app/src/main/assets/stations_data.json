@@ -1,0 +1,756 @@
+{
+  "stations": [
+    {
+      "stationCode": "SBC",
+      "stationName": "Bangalore City",
+      "stationNameKannada": "ಬೆಂಗಳೂರು ನಗರ",
+      "trains": [
+        {
+          "trainNumber": "12007",
+          "trainName": "Shatabdi Express",
+          "trainNameKannada": "ಶತಾಬ್ದಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "06:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "AC", "label": "C1", "labelKannada": "ಎ.ಸಿ-1" },
+            { "type": "AC", "label": "C2", "labelKannada": "ಎ.ಸಿ-2" },
+            { "type": "AC", "label": "C3", "labelKannada": "ಎ.ಸಿ-3" },
+            { "type": "AC", "label": "C4", "labelKannada": "ಎ.ಸಿ-4" }
+          ]
+        },
+        {
+          "trainNumber": "16571",
+          "trainName": "Mysuru Express",
+          "trainNameKannada": "ಮೈಸೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 3,
+          "departureTime": "08:15",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        },
+        {
+          "trainNumber": "11013",
+          "trainName": "Mumbai Express",
+          "trainNameKannada": "ಮುಂಬೈ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 5,
+          "departureTime": "20:30",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "SLEEPER", "label": "S3", "labelKannada": "ಸ್ಲೀಪರ್-3" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" },
+            { "type": "AC", "label": "A1", "labelKannada": "ಎ.ಸಿ-2" }
+          ]
+        }
+      ]
+    },
+    {
+      "stationCode": "MYS",
+      "stationName": "Mysuru",
+      "stationNameKannada": "ಮೈಸೂರು",
+      "trains": [
+        {
+          "trainNumber": "16571",
+          "trainName": "Mysuru Express",
+          "trainNameKannada": "ಮೈಸೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 2,
+          "departureTime": "06:30",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        },
+        {
+          "trainNumber": "16536",
+          "trainName": "Gol Gumbaz Express",
+          "trainNameKannada": "ಗೋಲ್ ಗುಂಬಜ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "09:15",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        },
+        {
+          "trainNumber": "12027",
+          "trainName": "Shatabdi Express",
+          "trainNameKannada": "ಶತಾಬ್ದಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 3,
+          "departureTime": "11:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "AC", "label": "C1", "labelKannada": "ಎ.ಸಿ-1" },
+            { "type": "AC", "label": "C2", "labelKannada": "ಎ.ಸಿ-2" },
+            { "type": "AC", "label": "C3", "labelKannada": "ಎ.ಸಿ-3" }
+          ]
+        }
+      ]
+    },
+    {
+      "stationCode": "MND",
+      "stationName": "Mandya",
+      "stationNameKannada": "ಮಂಡ್ಯ",
+      "trains": [
+        {
+          "trainNumber": "16571",
+          "trainName": "Mysuru Express",
+          "trainNameKannada": "ಮೈಸೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "07:10",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" }
+          ]
+        },
+        {
+          "trainNumber": "56292",
+          "trainName": "Bangalore Passenger",
+          "trainNameKannada": "ಬೆಂಗಳೂರು ಪ್ಯಾಸೆಂಜರ್",
+          "platform": 2,
+          "departureTime": "08:45",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" }
+          ]
+        },
+        {
+          "trainNumber": "17302",
+          "trainName": "Dharwad Express",
+          "trainNameKannada": "ಧಾರವಾಡ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "13:30",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        }
+      ]
+    },
+    {
+      "stationCode": "HAS",
+      "stationName": "Hassan",
+      "stationNameKannada": "ಹಾಸನ",
+      "trains": [
+        {
+          "trainNumber": "16517",
+          "trainName": "KSK Express",
+          "trainNameKannada": "ಕೆ.ಎಸ್.ಕೆ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "07:30",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" }
+          ]
+        },
+        {
+          "trainNumber": "56233",
+          "trainName": "Hassan Passenger",
+          "trainNameKannada": "ಹಾಸನ ಪ್ಯಾಸೆಂಜರ್",
+          "platform": 2,
+          "departureTime": "10:15",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" }
+          ]
+        },
+        {
+          "trainNumber": "16591",
+          "trainName": "Hampi Express",
+          "trainNameKannada": "ಹಂಪಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "21:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        }
+      ]
+    },
+    {
+      "stationCode": "DVG",
+      "stationName": "Davangere",
+      "stationNameKannada": "ದಾವಣಗೆರೆ",
+      "trains": [
+        {
+          "trainNumber": "11013",
+          "trainName": "Mumbai Express",
+          "trainNameKannada": "ಮುಂಬೈ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 2,
+          "departureTime": "05:45",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        },
+        {
+          "trainNumber": "16589",
+          "trainName": "Rani Chennamma Express",
+          "trainNameKannada": "ರಾಣಿ ಚೆನ್ನಮ್ಮ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "11:30",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "SLEEPER", "label": "S3", "labelKannada": "ಸ್ಲೀಪರ್-3" }
+          ]
+        },
+        {
+          "trainNumber": "17301",
+          "trainName": "Dharwad Passenger",
+          "trainNameKannada": "ಧಾರವಾಡ ಪ್ಯಾಸೆಂಜರ್",
+          "platform": 3,
+          "departureTime": "14:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" }
+          ]
+        }
+      ]
+    },
+    {
+      "stationCode": "UBL",
+      "stationName": "Hubballi",
+      "stationNameKannada": "ಹುಬ್ಬಳ್ಳಿ",
+      "trains": [
+        {
+          "trainNumber": "16589",
+          "trainName": "Rani Chennamma Express",
+          "trainNameKannada": "ರಾಣಿ ಚೆನ್ನಮ್ಮ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 3,
+          "departureTime": "08:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "SLEEPER", "label": "S3", "labelKannada": "ಸ್ಲೀಪರ್-3" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        },
+        {
+          "trainNumber": "16536",
+          "trainName": "Gol Gumbaz Express",
+          "trainNameKannada": "ಗೋಲ್ ಗುಂಬಜ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "12:45",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        },
+        {
+          "trainNumber": "17307",
+          "trainName": "Basava Express",
+          "trainNameKannada": "ಬಸವ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 2,
+          "departureTime": "17:20",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" }
+          ]
+        }
+      ]
+    },
+    {
+      "stationCode": "BJP",
+      "stationName": "Vijayapura",
+      "stationNameKannada": "ವಿಜಯಪುರ",
+      "trains": [
+        {
+          "trainNumber": "16535",
+          "trainName": "Gol Gumbaz Express",
+          "trainNameKannada": "ಗೋಲ್ ಗುಂಬಜ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "06:15",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        },
+        {
+          "trainNumber": "17308",
+          "trainName": "Basava Express",
+          "trainNameKannada": "ಬಸವ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 2,
+          "departureTime": "14:30",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" }
+          ]
+        },
+        {
+          "trainNumber": "11423",
+          "trainName": "Solapur Express",
+          "trainNameKannada": "ಸೋಲಾಪುರ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 3,
+          "departureTime": "19:45",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" }
+          ]
+        }
+      ]
+    },
+    {
+      "stationCode": "GDG",
+      "stationName": "Gadag",
+      "stationNameKannada": "ಗದಗ",
+      "trains": [
+        {
+          "trainNumber": "17307",
+          "trainName": "Basava Express",
+          "trainNameKannada": "ಬಸವ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "09:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" }
+          ]
+        },
+        {
+          "trainNumber": "56903",
+          "trainName": "Gadag Passenger",
+          "trainNameKannada": "ಗದಗ ಪ್ಯಾಸೆಂಜರ್",
+          "platform": 2,
+          "departureTime": "12:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" }
+          ]
+        },
+        {
+          "trainNumber": "16591",
+          "trainName": "Hampi Express",
+          "trainNameKannada": "ಹಂಪಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "22:30",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" }
+          ]
+        }
+      ]
+    },
+    {
+      "stationCode": "BAY",
+      "stationName": "Ballari",
+      "stationNameKannada": "ಬಳ್ಳಾರಿ",
+      "trains": [
+        {
+          "trainNumber": "16591",
+          "trainName": "Hampi Express",
+          "trainNameKannada": "ಹಂಪಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "07:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        },
+        {
+          "trainNumber": "17430",
+          "trainName": "Rayalaseema Express",
+          "trainNameKannada": "ರಾಯಲಸೀಮಾ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 2,
+          "departureTime": "15:30",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" }
+          ]
+        },
+        {
+          "trainNumber": "57490",
+          "trainName": "Ballari Passenger",
+          "trainNameKannada": "ಬಳ್ಳಾರಿ ಪ್ಯಾಸೆಂಜರ್",
+          "platform": 3,
+          "departureTime": "10:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" }
+          ]
+        }
+      ]
+    },
+    {
+      "stationCode": "BGM",
+      "stationName": "Belagavi",
+      "stationNameKannada": "ಬೆಳಗಾವಿ",
+      "trains": [
+        {
+          "trainNumber": "16590",
+          "trainName": "Rani Chennamma Express",
+          "trainNameKannada": "ರಾಣಿ ಚೆನ್ನಮ್ಮ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 2,
+          "departureTime": "07:45",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        },
+        {
+          "trainNumber": "11006",
+          "trainName": "Puducherry Express",
+          "trainNameKannada": "ಪುದುಚೇರಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "13:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        },
+        {
+          "trainNumber": "16217",
+          "trainName": "Mysore Express",
+          "trainNameKannada": "ಮೈಸೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 3,
+          "departureTime": "19:15",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" }
+          ]
+        }
+      ]
+    },
+    {
+      "stationCode": "GTL",
+      "stationName": "Guntakal",
+      "stationNameKannada": "ಗುಂತಕಲ್",
+      "trains": [
+        {
+          "trainNumber": "17430",
+          "trainName": "Rayalaseema Express",
+          "trainNameKannada": "ರಾಯಲಸೀಮಾ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "08:30",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" }
+          ]
+        },
+        {
+          "trainNumber": "57491",
+          "trainName": "Guntakal Passenger",
+          "trainNameKannada": "ಗುಂತಕಲ್ ಪ್ಯಾಸೆಂಜರ್",
+          "platform": 2,
+          "departureTime": "11:15",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" }
+          ]
+        },
+        {
+          "trainNumber": "17416",
+          "trainName": "Haripriya Express",
+          "trainNameKannada": "ಹರಿಪ್ರಿಯಾ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "18:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        }
+      ]
+    },
+    {
+      "stationCode": "SKLR",
+      "stationName": "Shivamogga",
+      "stationNameKannada": "ಶಿವಮೊಗ್ಗ",
+      "trains": [
+        {
+          "trainNumber": "16227",
+          "trainName": "Shimoga Express",
+          "trainNameKannada": "ಶಿವಮೊಗ್ಗ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "06:45",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" }
+          ]
+        },
+        {
+          "trainNumber": "56901",
+          "trainName": "Shimoga Passenger",
+          "trainNameKannada": "ಶಿವಮೊಗ್ಗ ಪ್ಯಾಸೆಂಜರ್",
+          "platform": 2,
+          "departureTime": "10:30",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" }
+          ]
+        },
+        {
+          "trainNumber": "16592",
+          "trainName": "Hampi Express",
+          "trainNameKannada": "ಹಂಪಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "20:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" }
+          ]
+        }
+      ]
+    },
+    {
+      "stationCode": "KOLAR",
+      "stationName": "Kolar",
+      "stationNameKannada": "ಕೋಲಾರ",
+      "trains": [
+        {
+          "trainNumber": "56902",
+          "trainName": "Kolar Passenger",
+          "trainNameKannada": "ಕೋಲಾರ ಪ್ಯಾಸೆಂಜರ್",
+          "platform": 1,
+          "departureTime": "07:15",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" }
+          ]
+        },
+        {
+          "trainNumber": "12609",
+          "trainName": "Bangalore Express",
+          "trainNameKannada": "ಬೆಂಗಳೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 2,
+          "departureTime": "09:30",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        },
+        {
+          "trainNumber": "16005",
+          "trainName": "Chennai Express",
+          "trainNameKannada": "ಚೆನ್ನೈ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "16:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" }
+          ]
+        }
+      ]
+    },
+    {
+      "stationCode": "TUMK",
+      "stationName": "Tumakuru",
+      "stationNameKannada": "ತುಮಕೂರು",
+      "trains": [
+        {
+          "trainNumber": "16571",
+          "trainName": "Mysuru Express",
+          "trainNameKannada": "ಮೈಸೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 2,
+          "departureTime": "07:50",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" }
+          ]
+        },
+        {
+          "trainNumber": "56231",
+          "trainName": "Tumkur Passenger",
+          "trainNameKannada": "ತುಮಕೂರು ಪ್ಯಾಸೆಂಜರ್",
+          "platform": 1,
+          "departureTime": "09:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" }
+          ]
+        },
+        {
+          "trainNumber": "17310",
+          "trainName": "Hubli Express",
+          "trainNameKannada": "ಹುಬ್ಬಳ್ಳಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 3,
+          "departureTime": "14:45",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" }
+          ]
+        }
+      ]
+    },
+    {
+      "stationCode": "CSTM",
+      "stationName": "Chitradurga",
+      "stationNameKannada": "ಚಿತ್ರದುರ್ಗ",
+      "trains": [
+        {
+          "trainNumber": "17302",
+          "trainName": "Dharwad Express",
+          "trainNameKannada": "ಧಾರವಾಡ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "08:10",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" }
+          ]
+        },
+        {
+          "trainNumber": "57192",
+          "trainName": "Chitradurga Passenger",
+          "trainNameKannada": "ಚಿತ್ರದುರ್ಗ ಪ್ಯಾಸೆಂಜರ್",
+          "platform": 2,
+          "departureTime": "11:45",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" }
+          ]
+        },
+        {
+          "trainNumber": "16592",
+          "trainName": "Hampi Express",
+          "trainNameKannada": "ಹಂಪಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "platform": 1,
+          "departureTime": "19:00",
+          "coaches": [
+            { "type": "ENGINE", "label": "ENG", "labelKannada": "ಎಂಜಿನ್" },
+            { "type": "GENERAL", "label": "GEN", "labelKannada": "ಸಾಮಾನ್ಯ" },
+            { "type": "LADIES", "label": "LAD", "labelKannada": "ಮಹಿಳಾ" },
+            { "type": "SLEEPER", "label": "S1", "labelKannada": "ಸ್ಲೀಪರ್-1" },
+            { "type": "SLEEPER", "label": "S2", "labelKannada": "ಸ್ಲೀಪರ್-2" },
+            { "type": "AC", "label": "B1", "labelKannada": "ಎ.ಸಿ-1" }
+          ]
+        }
+      ]
+    }
+  ]
+}
